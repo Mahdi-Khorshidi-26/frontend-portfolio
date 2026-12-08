@@ -21,7 +21,7 @@ export const projects: Project[] = [
     stack: ["Hydrogen", "React 19", "TypeScript", "React Router 7", "SSR"],
     year: "Jun 2023 → now",
     imageSeed: "b2b-storefront",
-    liveUrl: "https://www.moeshomecollection.com",
+    liveUrl: "https://dev.moeshome.com/",
     metrics: [
       { label: "lines of TS", value: "139k" },
       { label: "feature modules", value: "21" },
@@ -34,7 +34,14 @@ export const projects: Project[] = [
     org: "Founder, sole engineer",
     blurb:
       "My own e-commerce platform: a server-first, RTL storefront plus a role-based admin CMS with tag-based caching, an audit log and SMS login.",
-    stack: ["Next.js", "React 19", "TypeScript", "Tailwind v4", "Prisma", "PostgreSQL"],
+    stack: [
+      "Next.js",
+      "React 19",
+      "TypeScript",
+      "Tailwind v4",
+      "Prisma",
+      "PostgreSQL",
+    ],
     year: "2024 → now",
     imageSeed: "negin-tabiat",
     liveUrl: "https://negintabiat.com",
@@ -53,7 +60,7 @@ export const projects: Project[] = [
     stack: ["Azure Functions", "Cosmos DB", "SAP HMC", "Shopify Admin Apps"],
     year: "2024 → now",
     imageSeed: "sap-sync",
-    liveUrl: "https://www.moeshomecollection.com",
+    liveUrl: "https://dev.moeshome.com/",
     metrics: [
       { label: "admin apps", value: "12" },
       { label: "retry window", value: "1 min" },
@@ -68,7 +75,7 @@ export const projects: Project[] = [
     stack: ["React", "GraphQL", "Apollo Client", "SCSS Modules"],
     year: "2023 → 2024",
     imageSeed: "magento-swatches",
-    liveUrl: "https://www.moeshomecollection.com",
+    liveUrl: "https://dev.moeshome.com/",
     metrics: [
       { label: "regions", value: "2" },
       { label: "variant axes", value: "colour + size" },
