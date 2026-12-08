@@ -44,7 +44,7 @@ export const projects: Project[] = [
     ],
     year: "2024 → now",
     imageSeed: "negin-tabiat",
-    liveUrl: "https://negintabiat.com",
+    liveUrl: "https://neginetabiat.com",
     metrics: [
       { label: "lines", value: "43k" },
       { label: "pages", value: "77" },
